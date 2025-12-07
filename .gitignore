@@ -1,0 +1,5 @@
+*.swp
+*.lock
+TuiClock.hs.gemini
+LICENSE
+*~
